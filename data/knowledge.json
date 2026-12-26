@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Brain Circuit Atlas",
-    "subtitle": "An evidence-linked map of the cerebellum, motor and prefrontal cortex, basal ganglia, hippocampus, thalamus, hypothalamus, colliculi & tectum, amygdala, visual cortex, insula, olfactory system, basal forebrain and their connections, with single-cell taxonomies, laminar wiring and primate homology, from molecules to mind",
+    "subtitle": "An evidence-linked map of the cerebellum, motor and prefrontal cortex, basal ganglia, hippocampus, thalamus, hypothalamus, habenula, colliculi & tectum, amygdala, visual cortex, insula, olfactory system, basal forebrain and their connections, with single-cell taxonomies, laminar wiring and primate homology, from molecules to mind",
     "version": "0.3",
     "disclaimer": "Summaries, link statuses and map scores were drafted with AI assistance from PubMed abstracts and need review by domain experts. Diagrams are schematic."
   },
@@ -1317,9 +1317,9 @@
     },
     {
       "id": "thalamus",
-      "label": "Thalamus & epithalamus",
+      "label": "Thalamus",
       "entity": "thalamus",
-      "query": "(\"thalamus\"[tiab] OR thalamocortical[tiab] OR \"thalamic reticular\"[tiab] OR habenula[tiab] OR epithalamus[tiab] OR \"zona incerta\"[tiab] OR pulvinar[tiab])",
+      "query": "(\"thalamus\"[tiab] OR thalamocortical[tiab] OR \"thalamic reticular\"[tiab] OR \"zona incerta\"[tiab] OR pulvinar[tiab])",
       "view": "thalamus",
       "views": [
         "atlas",
@@ -1329,18 +1329,46 @@
         "library"
       ],
       "levelDesc": {
-        "regional": "Nuclei, nuclear groups & epithalamus",
+        "regional": "Thalamic nuclei and nuclear groups",
         "circuit": "First-order vs higher-order, core vs matrix, TRN gain control",
         "cellular": "Relay projection neurons, local interneurons, TRN pacemakers"
       },
       "intro": {
-        "title": "The thalamus & epithalamus: driver and modulator gateway",
-        "text": "The central sensory, motor and cognitive relay and synchronizing hub of the forebrain. Organized along two orthogonal axes: driver source (first-order subcortical vs higher-order cortical L5B transthalamic) and cortical termination (focal L4 core vs diffuse L1 matrix), regulated by the inhibitory thalamic reticular nucleus and epithalamic habenular circuits."
+        "title": "The thalamus: relay and coordination hub",
+        "text": "The central sensory, motor and cognitive relay and synchronizing hub of the forebrain. Organized along two orthogonal axes: driver source (first-order subcortical vs higher-order cortical L5B transthalamic) and cortical termination (focal L4 core vs diffuse L1 matrix), regulated by the inhibitory thalamic reticular nucleus."
       },
       "speciesNote": {
-        "human": "Human: thalamus, subthalamic nucleus and epithalamus from the Allen Human 3D reference atlas.",
-        "mouse": "Mouse: Allen CCFv3 parcellation of VM, VAL, MD, PF, LGd, MG, LP, PVT, TRN and habenula.",
+        "human": "Human: thalamic and subthalamic structures from the Allen Human 3D reference atlas; the atlas does not separately label the habenula.",
+        "mouse": "Mouse: Allen CCFv3 parcellation of VM, VAL, MD, PF, LGd, MG, LP, PVT and TRN.",
         "macaque": "Macaque: SARM subcortical atlas parcellation of VA, VLa, VLp, MD, CMn-PF, Pulvinar and RT."
+      }
+    },
+    {
+      "id": "habenula",
+      "label": "Habenula",
+      "entity": "habenula",
+      "query": "(habenula[tiab] OR habenular[tiab] OR epithalamus[tiab] OR \"habenulo-interpeduncular\"[tiab])",
+      "view": "habenula",
+      "views": [
+        "atlas",
+        "scales",
+        "gaps",
+        "lab",
+        "library"
+      ],
+      "levelDesc": {
+        "regional": "Medial and lateral habenula and their neighboring targets",
+        "circuit": "Forebrain inputs, habenular outputs and habenulo-midbrain pathways",
+        "cellular": "Molecularly distinct MHb/LHb projection populations and cotransmission"
+      },
+      "intro": {
+        "title": "The habenula: forebrain input to midbrain systems",
+        "text": "The medial and lateral habenula are distinct epithalamic pathways: septal input reaches the interpeduncular nucleus through the MHb, while the LHb links limbic and basal-ganglia signals to midbrain neuromodulatory systems. The map keeps rodent tracing, primate recordings and human functional connectivity distinct."
+      },
+      "speciesNote": {
+        "human": "Human: the Allen 3D atlas used here does not separately label the habenula, so its markers are approximate. Human evidence includes fMRI and recordings in patients receiving deep brain stimulation; functional connectivity is not a direct axonal projection.",
+        "mouse": "Mouse: Allen CCFv3 separates the medial and lateral habenula. Most curated cell-type, tracing and causal circuit evidence is from mice.",
+        "macaque": "Macaque: the habenula is shown with approximate markers in this build. Curated primate evidence includes LHb recordings in rhesus monkeys; the present atlas does not provide a dedicated habenula mesh."
       }
     },
     {
@@ -13653,8 +13681,33 @@
       "region": "thalamus"
     },
     {
+      "id": "habenula",
+      "name": "Habenula",
+      "level": "regional",
+      "kind": "region",
+      "aka": [
+        "Hb",
+        "habenular complex",
+        "epithalamic habenula"
+      ],
+      "domains": [
+        "reward",
+        "emotion",
+        "homeostasis",
+        "architecture"
+      ],
+      "summary": "The paired epithalamic habenula contains medial and lateral divisions with distinct cellular populations and projection organization (reviews; mouse). Human fMRI and intracranial recordings associate habenular connectivity and activity with midbrain and forebrain networks, monetary losses and decision risk; functional coupling does not establish a direct tract (human).",
+      "refs": [
+        "groos2024",
+        "hashikawa2020",
+        "ely2019",
+        "manssuer2023"
+      ],
+      "region": "habenula"
+    },
+    {
       "id": "mhb",
-      "parent": "thalamus",
+      "parent": "habenula",
       "name": "Medial habenula",
       "level": "regional",
       "kind": "nucleus",
@@ -13666,16 +13719,18 @@
         "emotion",
         "homeostasis"
       ],
-      "summary": "Epithalamic structure receiving septal input and projecting via fasciculus retroflexus to the interpeduncular nucleus (IPN) to mediate nicotine withdrawal and fear responses.",
+      "summary": "In mice, tracing identified GABAergic input from medial septum and diagonal band and an MHb projection to the interpeduncular nucleus (IPN) capable of releasing glutamate in addition to acetylcholine and substance P. MHb-IPN nicotinic signaling and glutamate cotransmission alter nicotine self-administration in mouse and rat experiments.",
       "refs": [
-        "wang2020ccf",
-        "hartig2021sarm"
+        "qin2009",
+        "antolinfontes2015",
+        "elayouby2021",
+        "souter2022"
       ],
-      "region": "thalamus"
+      "region": "habenula"
     },
     {
       "id": "lhb",
-      "parent": "thalamus",
+      "parent": "habenula",
       "name": "Lateral habenula (negative reward prediction error)",
       "level": "regional",
       "kind": "nucleus",
@@ -13685,15 +13740,82 @@
       ],
       "domains": [
         "reward",
-        "emotion"
+        "emotion",
+        "architecture"
       ],
-      "summary": "Epithalamic hub receiving negative-valence inputs from EPN/GPi, ventral pallidum and prefrontal cortex, projecting to RMTg and VTA/DRN to signal disappointment, negative RPE and behavioral despair; major target of rapid ketamine action.",
+      "summary": "The LHb receives limbic and basal-ganglia inputs and projects to midbrain neuromodulatory systems; mouse tracing maps outputs to the RMTg, raphe, hypothalamus and pontine tegmentum. In rhesus monkeys LHb activity distinguished reward-predicting from no-reward targets, while in rat and mouse depression models ketamine reversed increased LHb bursting.",
       "refs": [
-        "wallace2017epn",
-        "haber2010reward",
-        "hartig2021sarm"
+        "hu2020",
+        "zahm2017",
+        "quina2015",
+        "matsumoto2007",
+        "yang2018"
       ],
-      "region": "thalamus"
+      "region": "habenula"
+    },
+    {
+      "id": "ipn",
+      "name": "Interpeduncular nucleus",
+      "level": "regional",
+      "kind": "nucleus",
+      "aka": [
+        "IPN",
+        "interpeduncular nucleus"
+      ],
+      "domains": [
+        "reward",
+        "homeostasis"
+      ],
+      "summary": "Midbrain target of medial-habenula projections. Mouse tracing found that MHb neurons projecting to the IPN can release glutamate in addition to acetylcholine and substance P; the MHb-IPN pathway is also implicated in nicotine aversion and withdrawal.",
+      "refs": [
+        "qin2009",
+        "antolinfontes2015",
+        "elayouby2021"
+      ]
+    },
+    {
+      "id": "mhb-cholinergic",
+      "parent": "mhb",
+      "name": "Cholinergic MHb\u2192IPN projection neurons",
+      "level": "cellular",
+      "kind": "projection neuron population",
+      "aka": [
+        "MHb cholinergic neurons",
+        "ChAT-positive medial habenula neurons"
+      ],
+      "domains": [
+        "reward",
+        "homeostasis"
+      ],
+      "summary": "Cholinergic neurons in ventral MHb co-release VGLUT1-dependent glutamate at IPN synapses; conditional loss of VGLUT1 reduced glutamatergic currents and increased nicotine self-administration in mice. \u03b13\u03b24* nicotinic receptor signaling in the MHb-IPN circuit also regulates nicotine intake in mouse and rat experiments.",
+      "refs": [
+        "qin2009",
+        "elayouby2021",
+        "souter2022"
+      ],
+      "region": "habenula"
+    },
+    {
+      "id": "lhb-vglut2",
+      "parent": "lhb",
+      "name": "VGLUT2-positive LHb projection neurons",
+      "level": "cellular",
+      "kind": "projection neuron population",
+      "aka": [
+        "LHb glutamatergic neurons",
+        "LHb Vglut2 neurons"
+      ],
+      "domains": [
+        "reward",
+        "emotion",
+        "architecture"
+      ],
+      "summary": "In mice, VGLUT2-positive LHb neurons receive inputs from more than 30 brain subregions and project mainly to midbrain and pontine regions, with similar overall input-output patterns in males and females. Single-cell profiling identified LHb neuronal subtypes that differentially target dopaminergic and GABAergic VTA cells.",
+      "refs": [
+        "huang2024",
+        "wallace2020"
+      ],
+      "region": "habenula"
     },
     {
       "id": "hypothalamus",
@@ -14884,27 +15006,6 @@
       "region": "basal-ganglia"
     },
     {
-      "id": "gpi-limbic",
-      "parent": "gpi",
-      "name": "Rostromedial GPi / EPN (Sst+ glutamate/GABA LHb projection)",
-      "level": "regional",
-      "kind": "subregion",
-      "aka": [
-        "limbic EPN",
-        "limbic GPi"
-      ],
-      "domains": [
-        "reward",
-        "emotion"
-      ],
-      "summary": "Limbic division of internal pallidum / EPN containing Sst+ neurons co-releasing glutamate and GABA directly onto the lateral habenula to signal negative outcome value.",
-      "refs": [
-        "wallace2017epn",
-        "ding2026homba"
-      ],
-      "region": "basal-ganglia"
-    },
-    {
       "id": "vp-dl",
       "parent": "ventral-pallidum",
       "name": "Dorsolateral ventral pallidum (reward seeking)",
@@ -14922,28 +15023,6 @@
       "refs": [
         "ledbetter2016bf",
         "haber2010reward"
-      ],
-      "region": "basal-ganglia"
-    },
-    {
-      "id": "vp-vm",
-      "parent": "ventral-pallidum",
-      "name": "Ventromedial ventral pallidum (hedonic hotspot & aversion)",
-      "level": "regional",
-      "kind": "subregion",
-      "aka": [
-        "vmVP",
-        "ventromedial VP"
-      ],
-      "domains": [
-        "reward",
-        "emotion",
-        "homeostasis"
-      ],
-      "summary": "Ventral pallidal division receiving NAc shell inputs; contains a caudal mu-opioid hedonic hotspot that enhances food liking, alongside Vglut2+ neurons projecting to LHb that drive aversion.",
-      "refs": [
-        "haber2010reward",
-        "steuernagel2022hypomap"
       ],
       "region": "basal-ganglia"
     },
@@ -15820,7 +15899,7 @@
     {
       "id": "lhb-bursting",
       "parent": "lhb",
-      "name": "LHb NMDAR/Cav3.1 burst neurons (ketamine-sensitive disappointment)",
+      "name": "LHb bursting neurons (ketamine-sensitive)",
       "level": "cellular",
       "kind": "neuron",
       "aka": [
@@ -15830,11 +15909,11 @@
         "reward",
         "emotion"
       ],
-      "summary": "Lateral habenula glutamatergic neurons that enter pathological bursting via Cav3.1 T-type calcium channels and NMDA receptors in depression; rapidly silenced by acute ketamine.",
+      "summary": "In rat and mouse depression models, LHb neurons show increased bursting and theta-band synchronization that ketamine reverses. Optogenetically evoked LHb bursting drove behavioral despair and anhedonia; local blockade of NMDARs or T-type calcium channels in LHb produced rapid antidepressant effects.",
       "refs": [
-        "wallace2017epn"
+        "yang2018"
       ],
-      "region": "thalamus"
+      "region": "habenula"
     },
     {
       "id": "arc-agrp",
@@ -30178,42 +30257,192 @@
       ]
     },
     {
-      "s": "mhb",
-      "t": "lhb",
-      "rel": "medial to lateral habenula communication coordinating negative valence",
-      "status": "supported",
+      "s": "lhb",
+      "t": "rmtg",
+      "rel": "mouse LHb projection to the rostromedial tegmental nucleus",
+      "status": "emerging",
       "kind": "structural",
       "refs": [
-        "wang2020ccf",
-        "wallace2017epn"
+        "quina2015"
+      ]
+    },
+    {
+      "s": "medial-septum",
+      "t": "mhb",
+      "rel": "GABAergic medial-septum input to MHb (mouse)",
+      "status": "emerging",
+      "kind": "anatomical",
+      "refs": [
+        "qin2009"
+      ]
+    },
+    {
+      "s": "diagonal-band",
+      "t": "mhb",
+      "rel": "GABAergic nucleus-of-diagonal-band input to MHb (mouse)",
+      "status": "emerging",
+      "kind": "anatomical",
+      "refs": [
+        "qin2009"
+      ]
+    },
+    {
+      "s": "mhb",
+      "t": "ipn",
+      "rel": "MHb projection to IPN; MHb projection neurons can release glutamate in addition to acetylcholine and substance P (mouse)",
+      "status": "emerging",
+      "kind": "anatomical",
+      "refs": [
+        "qin2009"
+      ]
+    },
+    {
+      "s": "mhb-cholinergic",
+      "t": "ipn",
+      "rel": "VGLUT1-dependent glutamate corelease from cholinergic MHb terminals at IPN synapses (mouse)",
+      "status": "emerging",
+      "kind": "mechanistic",
+      "tx": "Glu",
+      "refs": [
+        "souter2022"
+      ]
+    },
+    {
+      "s": "lh",
+      "t": "lhb",
+      "rel": "Lateral-hypothalamic VGLUT2 neurons project to LHb and encode negative valence in mice",
+      "status": "emerging",
+      "kind": "synaptic",
+      "tx": "Glu",
+      "refs": [
+        "lazaridis2019"
       ]
     },
     {
       "s": "lhb",
-      "t": "rmtg",
-      "rel": "lateral habenula excitatory drive to rostromedial tegmental nucleus",
-      "status": "established",
+      "t": "drn",
+      "rel": "Mouse LHb projection to caudal dorsal raphe",
+      "status": "emerging",
       "kind": "structural",
       "refs": [
-        "wallace2017epn",
-        "azcorra2023dopamine"
+        "quina2015"
       ]
     },
     {
-      "s": "lhb-bursting",
-      "t": "rmtg-gaba",
-      "rel": "LHb bursting neurons encoding negative reward prediction error driving RMTg GABAergic firing",
-      "status": "supported",
-      "kind": "mechanistic",
-      "laminar": {
-        "src_layer": "LHb",
-        "dst_layer": "RMTg",
-        "cell_class": "Glutamatergic",
-        "hierarchy_dir": "feedforward"
-      },
+      "s": "lhb",
+      "t": "lh",
+      "rel": "Mouse LHb projection to lateral hypothalamus",
+      "status": "emerging",
+      "kind": "structural",
       "refs": [
-        "wallace2017epn",
-        "azcorra2023dopamine"
+        "quina2015"
+      ]
+    },
+    {
+      "s": "lhb",
+      "t": "lhb-bursting",
+      "rel": "NMDAR- and T-type-channel-dependent LHb bursting in mouse and rat depression models",
+      "status": "emerging",
+      "kind": "mechanistic",
+      "species": [
+        "mouse",
+        "rat"
+      ],
+      "refs": [
+        "yang2018"
+      ]
+    },
+    {
+      "s": "lhb-vglut2",
+      "t": "vta",
+      "rel": "Mouse LHb neuronal subtypes differentially target dopaminergic and GABAergic VTA cells",
+      "status": "emerging",
+      "kind": "synaptic",
+      "tx": "Glu",
+      "refs": [
+        "wallace2020"
+      ]
+    },
+    {
+      "s": "lhb",
+      "t": "vta",
+      "rel": "Electrical stimulation of rhesus LHb strongly inhibited dopamine neurons; this functional effect does not establish a direct projection",
+      "status": "emerging",
+      "kind": "functional",
+      "species": [
+        "macaque"
+      ],
+      "refs": [
+        "matsumoto2007"
+      ]
+    },
+    {
+      "s": "habenula",
+      "t": "vta",
+      "rel": "Positive resting-state functional connectivity with VTA (human; not evidence of a direct axonal projection)",
+      "status": "emerging",
+      "kind": "functional",
+      "species": [
+        "human"
+      ],
+      "refs": [
+        "ely2019",
+        "torrisi2017"
+      ]
+    },
+    {
+      "s": "habenula",
+      "t": "drn",
+      "rel": "Positive resting-state functional connectivity with raphe nuclei (human; not evidence of a direct axonal projection)",
+      "status": "emerging",
+      "kind": "functional",
+      "species": [
+        "human"
+      ],
+      "refs": [
+        "ely2019",
+        "torrisi2017"
+      ]
+    },
+    {
+      "s": "habenula",
+      "t": "pag",
+      "rel": "Pain-related functional connectivity with PAG (human; not evidence of a direct axonal projection)",
+      "status": "emerging",
+      "kind": "functional",
+      "species": [
+        "human"
+      ],
+      "refs": [
+        "ely2019",
+        "torrisi2017",
+        "shelton2012"
+      ]
+    },
+    {
+      "s": "habenula",
+      "t": "nac",
+      "rel": "Positive resting-state functional connectivity with nucleus accumbens (human; not evidence of a direct axonal projection)",
+      "status": "emerging",
+      "kind": "functional",
+      "species": [
+        "human"
+      ],
+      "refs": [
+        "ely2019"
+      ]
+    },
+    {
+      "s": "habenula",
+      "t": "ains",
+      "rel": "Positive resting-state functional connectivity with anterior insula (human; not evidence of a direct axonal projection)",
+      "status": "emerging",
+      "kind": "functional",
+      "species": [
+        "human"
+      ],
+      "refs": [
+        "ely2019"
       ]
     },
     {
@@ -31580,22 +31809,14 @@
       ]
     },
     {
-      "s": "gpi-limbic",
-      "t": "lhb",
-      "rel": "limbic EPN/GPi territory projecting to lateral habenula to encode negative reward outcomes",
-      "status": "supported",
-      "kind": "structural",
-      "refs": [
-        "wallace2017epn",
-        "hartig2021sarm"
-      ]
-    },
-    {
       "s": "epn-limbic-glugaba",
       "t": "lhb",
       "rel": "somatostatin-expressing EPN neurons co-releasing glutamate and GABA onto LHb",
-      "status": "supported",
+      "status": "emerging",
       "kind": "mechanistic",
+      "species": [
+        "mouse"
+      ],
       "refs": [
         "wallace2017epn"
       ]
@@ -31609,17 +31830,6 @@
       "refs": [
         "ledbetter2016bf",
         "haber2010reward"
-      ]
-    },
-    {
-      "s": "vp-vm",
-      "t": "lhb",
-      "rel": "ventromedial ventral pallidum projecting to lateral habenula to signal loss",
-      "status": "supported",
-      "kind": "structural",
-      "refs": [
-        "ledbetter2016bf",
-        "wallace2017epn"
       ]
     },
     {
@@ -33556,22 +33766,6 @@
     },
     {
       "s": "basal-forebrain",
-      "t": "lhb",
-      "rel": "substantia innominata and preoptic VGLUT2+ glutamatergic projection neurons project directly to the lateral habenula, signaling negative valence, behavioral aversion, and behavioral arrest (mouse)",
-      "status": "established",
-      "kind": "synaptic",
-      "tx": "Glu",
-      "regions": [
-        "basal-forebrain",
-        "thalamus"
-      ],
-      "refs": [
-        "do2016",
-        "kim2015"
-      ]
-    },
-    {
-      "s": "basal-forebrain",
       "t": "vta",
       "rel": "basal forebrain glutamatergic and cholinergic projection neurons innervate the ventral tegmental area (VTA) to promote behavioral arousal, wakefulness, and salience-guided reinforcement (mouse)",
       "status": "established",
@@ -33632,17 +33826,6 @@
     {
       "s": "substantia-innominata",
       "t": "bf-glutamatergic",
-      "kind": "synaptic",
-      "status": "established",
-      "tx": "Glu",
-      "refs": [
-        "do2016",
-        "kim2015"
-      ]
-    },
-    {
-      "s": "bf-glutamatergic",
-      "t": "lhb",
       "kind": "synaptic",
       "status": "established",
       "tx": "Glu",
@@ -37436,13 +37619,17 @@
         "reuniens": "thalamus",
         "trn": "thalamus",
         "zi": "thalamus",
-        "mhb": "thalamus",
-        "lhb": "thalamus",
+        "mhb": "habenula",
+        "lhb": "habenula",
+        "mhb-cholinergic": "mhb",
+        "lhb-vglut2": "lhb",
+        "ipn": "habenula",
+        "epn-limbic-glugaba": "gpi",
         "thal-core-relay": "thalamus",
         "thal-matrix-relay": "thalamus",
         "trn-spp1-core": "thalamus",
         "trn-ecel1-edge": "thalamus",
-        "lhb-bursting": "thalamus",
+        "lhb-bursting": "lhb",
         "vpmpc": "thalamus",
         "mgv": "thalamus",
         "mgd": "thalamus",
@@ -37581,13 +37768,17 @@
         "reuniens": "thalamus",
         "trn": "thalamus",
         "zi": "thalamus",
-        "mhb": "thalamus",
-        "lhb": "thalamus",
+        "mhb": "habenula",
+        "lhb": "habenula",
+        "mhb-cholinergic": "mhb",
+        "lhb-vglut2": "lhb",
+        "ipn": "habenula",
+        "epn-limbic-glugaba": "gpi",
         "thal-core-relay": "thalamus",
         "thal-matrix-relay": "thalamus",
         "trn-spp1-core": "thalamus",
         "trn-ecel1-edge": "thalamus",
-        "lhb-bursting": "thalamus",
+        "lhb-bursting": "lhb",
         "vpmpc": "thalamus",
         "mgv": "thalamus",
         "mgd": "thalamus",
@@ -37739,13 +37930,17 @@
         "reuniens": "thalamus",
         "trn": "thalamus",
         "zi": "thalamus",
-        "mhb": "thalamus",
-        "lhb": "thalamus",
+        "mhb": "habenula",
+        "lhb": "habenula",
+        "mhb-cholinergic": "mhb",
+        "lhb-vglut2": "lhb",
+        "ipn": "habenula",
+        "epn-limbic-glugaba": "gpi",
         "thal-core-relay": "thalamus",
         "thal-matrix-relay": "thalamus",
         "trn-spp1-core": "thalamus",
         "trn-ecel1-edge": "thalamus",
-        "lhb-bursting": "thalamus",
+        "lhb-bursting": "lhb",
         "vpmpc": "thalamus",
         "mgv": "thalamus",
         "mgd": "thalamus",
@@ -38889,9 +39084,7 @@
           "trn>thal-val",
           "trn-spp1-core>vpm",
           "trn-ecel1-edge>thal-md",
-          "zi>pom",
-          "mhb>lhb",
-          "lhb>rmtg"
+          "zi>pom"
         ]
       },
       {
@@ -39740,6 +39933,57 @@
         "view": "overview"
       },
       {
+        "id": "habenula-mhb-ipn",
+        "name": "Medial habenula to interpeduncular pathway",
+        "region": "habenula",
+        "links": [
+          "medial-septum>mhb",
+          "diagonal-band>mhb",
+          "mhb>ipn",
+          "mhb-cholinergic>ipn"
+        ],
+        "desc": "Mouse tracing supports GABAergic septal inputs to the MHb and an MHb projection to the IPN. Separate mouse studies show VGLUT1-dependent glutamate corelease from cholinergic MHb terminals at IPN synapses."
+      },
+      {
+        "id": "habenula-lhb-value",
+        "name": "Lateral habenula value and aversion pathways",
+        "region": "habenula",
+        "links": [
+          "lh>lhb",
+          "epn-limbic-glugaba>lhb",
+          "lhb>rmtg",
+          "lhb>drn",
+          "lhb>lh",
+          "lhb-vglut2>vta"
+        ],
+        "desc": "Mouse tracing and cell-specific studies support lateral-hypothalamic and limbic EPN input to LHb, with LHb output to RMTg, raphe, hypothalamus and VTA targets. The pathway components come from distinct experiments and should not be read as one tested serial chain."
+      },
+      {
+        "id": "habenula-macaque-recording",
+        "name": "Rhesus habenula reward signals",
+        "region": "habenula",
+        "species": [
+          "macaque"
+        ],
+        "links": [
+          "lhb>vta"
+        ],
+        "desc": "Rhesus recordings found reward-prediction-related activity in LHb and dopamine neurons; electrical stimulation of LHb strongly inhibited dopamine neurons. This is a functional influence, not evidence that the atlas has traced a direct macaque axonal projection."
+      },
+      {
+        "id": "habenula-human-functional-connectivity",
+        "name": "Human habenula functional-connectivity network",
+        "region": "habenula",
+        "links": [
+          "habenula>vta",
+          "habenula>drn",
+          "habenula>pag",
+          "habenula>nac",
+          "habenula>ains"
+        ],
+        "desc": "Human fMRI studies report functional connectivity with VTA, raphe, PAG, nucleus accumbens and anterior insula. These correlations do not establish direct axonal projections."
+      },
+      {
         "id": "bf-gaba-circuit",
         "name": "Septohippocampal & cortical GABAergic circuits (PV+)",
         "region": "basal-forebrain",
@@ -39771,12 +40015,11 @@
           "medial-septum>subiculum",
           "medial-septum>mec",
           "medial-septum>lateral-septum",
-          "basal-forebrain>lhb",
           "basal-forebrain>vta",
           "basal-forebrain>pfc",
           "lateral-septum>vta"
         ],
-        "desc": "VGLUT2-expressing glutamatergic projection neurons in the medial septum, diagonal band, and substantia innominata. Medial septal VGLUT2+ neurons fire in direct proportion to running velocity, providing an excitatory speed signal directly to principal cells and interneurons across the hippocampus (DG, CA3, CA1, subiculum) and medial entorhinal cortex (MEC) to modulate theta amplitude, frequency, and grid/place cell firing. Concurrently, substantia innominata/diagonal band VGLUT2+ neurons project strongly to the lateral habenula (LHb) and VTA to signal punishment avoidance, negative valence, and defensive arrest."
+        "desc": "VGLUT2-expressing glutamatergic projection neurons in the medial septum, diagonal band, and substantia innominata. Medial septal VGLUT2+ neurons fire in direct proportion to running velocity, providing an excitatory speed signal to hippocampal principal cells and interneurons and medial entorhinal cortex (MEC), where they modulate theta and grid/place-cell activity."
       },
       {
         "id": "bf-septohippocampal",
@@ -39825,7 +40068,6 @@
           "basal-forebrain>pfc",
           "basal-forebrain>acc",
           "basal-forebrain>amygdala",
-          "basal-forebrain>lhb",
           "basal-forebrain>vta",
           "medial-septum>dg",
           "medial-septum>ca1",
@@ -39833,7 +40075,7 @@
           "ca1>lateral-septum",
           "lateral-septum>medial-septum"
         ],
-        "desc": "The canonical tripartite architecture of the basal forebrain: cholinergic (ChAT+), GABAergic (PV+/SOM+), and glutamatergic (VGLUT2+) projection neurons operating in concert. While cholinergic neurons provide tonic state-dependent neuromodulation and subsecond attentional cue transients, fast-spiking PV+ GABAergic neurons deliver phase-locked rhythmic disinhibition to pace theta and gamma rhythms, and VGLUT2+ neurons deliver speed signals to the hippocampus and aversive/arousal signals to the lateral habenula and VTA."
+        "desc": "The canonical tripartite architecture of the basal forebrain: cholinergic (ChAT+), GABAergic (PV+/SOM+), and glutamatergic (VGLUT2+) projection neurons operating in concert. Cholinergic neurons provide state-dependent neuromodulation and attentional cue transients, while PV+ GABAergic neurons contribute rhythmic disinhibition to cortical and hippocampal circuits."
       },
       {
         "id": "bf-ascending-arousal",
@@ -39851,6 +40093,11 @@
       }
     ],
     "composite": {
+      "habenula": [
+        "mhb",
+        "lhb",
+        "ipn"
+      ],
       "motor-cortex": [
         "m1",
         "premotor"
