@@ -30289,9 +30289,10 @@
     {
       "s": "mhb",
       "t": "ipn",
-      "rel": "MHb projection to IPN; MHb projection neurons can release glutamate in addition to acetylcholine and substance P (mouse)",
+      "rel": "Cholinergic MHb projection to IPN; projection neurons can release glutamate in addition to acetylcholine and substance P (mouse)",
       "status": "emerging",
       "kind": "anatomical",
+      "tx": "ACh",
       "refs": [
         "qin2009"
       ]
@@ -39942,7 +39943,7 @@
           "mhb>ipn",
           "mhb-cholinergic>ipn"
         ],
-        "desc": "Mouse tracing supports GABAergic septal inputs to the MHb and an MHb projection to the IPN. Separate mouse studies show VGLUT1-dependent glutamate corelease from cholinergic MHb terminals at IPN synapses."
+        "desc": "Mouse tracing supports GABAergic septal inputs to the MHb and a cholinergic MHb projection to the IPN. Separate mouse studies show VGLUT1-dependent glutamate corelease from cholinergic MHb terminals at IPN synapses."
       },
       {
         "id": "habenula-lhb-value",
