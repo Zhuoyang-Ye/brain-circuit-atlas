@@ -48,21 +48,27 @@ The atlas is indexed by anatomy, so a clinical condition is not a region. The **
 
 | Region | Entities | Links | Chains | Open questions | Papers |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Cerebellum | 143 | 298 | 24 | 19 | 260 |
-| Motor cortex | 52 | 68 | 12 | 6 | 68 |
-| Prefrontal cortex | 77 | 108 | 15 | 7 | 74 |
-| Basal ganglia | 49 | 56 | 12 | 5 | 44 |
-| Hippocampus | 56 | 68 | 10 | 8 | 77 |
-| Amygdala | 56 | 63 | 14 | 7 | 62 |
-| Visual cortex | 41 | 44 | 9 | 5 | 52 |
-| Insula | 33 | 33 | 4 | 5 | 39 |
-| Olfactory system | 23 | 24 | 4 | 4 | 39 |
-| Basal forebrain | 40 | 48 | 5 | 4 | 26 |
+| Cerebellum | 159 | 318 | 24 | 19 | 266 |
+| Motor cortex | 106 | 125 | 11 | 5 | 86 |
+| Prefrontal cortex | 113 | 150 | 15 | 7 | 95 |
+| Basal ganglia | 135 | 141 | 12 | 5 | 64 |
+| Hippocampus | 79 | 103 | 10 | 8 | 86 |
+| Amygdala | 81 | 89 | 14 | 7 | 68 |
+| Visual cortex | 54 | 58 | 9 | 5 | 61 |
+| Insula | 50 | 49 | 4 | 5 | 45 |
+| Olfactory system | 25 | 26 | 4 | 4 | 41 |
+| Basal forebrain | 48 | 61 | 5 | 4 | 28 |
+| Thalamus | 142 | 138 | 10 | 3 | 53 |
+| Habenula | 17 | 17 | 0 | 0 | 18 |
+| Hypothalamus | 57 | 48 | 0 | 0 | 8 |
+| Colliculi & midbrain tectum | 42 | 40 | 0 | 0 | 10 |
 | ADHD (condition) | 63 | 95 | 12 | 8 | 30 |
 | Octopus brain | 32 | 53 | 3 | 4 | 51 |
 | Fruit fly brain | 86 | 150 | 13 | 10 | 108 |
 
-Some structures, such as the thalamus, striatum, VTA, amygdala, hippocampus, lateral hypothalamus, basal forebrain, dopamine and the spinal cord, are shared and appear in several regions. So do links between regions, such as cerebellar output reaching motor and prefrontal cortex through the thalamus, septohippocampal acetylcholine/GABA cotransmission, striatal regulation of amygdalar acetylcholine via substantia innominata, or ascending arousal projections from brainstem to default mode network. The totals are 422 entities, 895 links, 103 chains, 74 open questions and 847 papers.
+Some structures, such as the thalamus, striatum, VTA, habenula, amygdala, hippocampus, lateral hypothalamus, basal forebrain, dopamine and spinal cord, are shared and appear in several regions. So do links between regions, such as cerebellar output reaching motor and prefrontal cortex through the thalamus, septohippocampal acetylcholine/GABA cotransmission, striatal regulation of amygdalar acetylcholine via substantia innominata, or ascending arousal projections from brainstem to default mode network. Across anatomical regions (unique records, excluding condition profiles) there are 584 entities, 1,135 links, 99 chains, 71 open questions and 900 papers.
+
+The Habenula view distinguishes the medial habenula–interpeduncular pathway from lateral habenula inputs and outputs, alongside human functional-connectivity findings and rhesus recordings. Mouse LHb and MHb use Allen CCFv3 meshes; human and macaque habenula markers and the IPN marker are approximate.
 
 The region sets:
 

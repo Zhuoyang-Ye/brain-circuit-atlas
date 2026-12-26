@@ -493,6 +493,12 @@ def extra_anchors(species, meshes, helpers):
         a['drn'] = sided([0.0, aq_lo[1] - 0.12, aq_lo[2] + 0.3 * (aq_hi[2] - aq_lo[2])])   # dorsal raphe: midline, just below the caudal aqueduct
         a['tmn'] = sided([0.25, slo[1] - 0.15, sc[2] + 0.15])   # posterior hypothalamus, below and in front of the STN
         a['lh'] = sided([0.45, sc[1] - 0.05, sc[2] + 0.45])     # lateral hypothalamus, in front of the STN
+        thlo, thhi, _ = bbox(meshes, 'thalamus')
+        thw = thhi[0] - thlo[0]
+        a['habenula'] = sided([0.1 * thw, thhi[1], thlo[2]])
+        a['mhb'] = sided([0.03 * thw, thhi[1], thlo[2]])        # approximate midline marker at the dorsal-posterior thalamus
+        a['lhb'] = sided([0.17 * thw, thhi[1], thlo[2]])        # approximate bilateral marker lateral to the MHb
+        a['ipn'] = sided([0.02 * thw, mlo[1] + 0.15 * (mhi[1] - mlo[1]), mlo[2] + 0.3 * (mhi[2] - mlo[2])])
 
         def right(key):   # mean of the right-hemisphere vertices of a bilateral mesh
             v = np.vstack([m['_v'] for m in meshes if m['key'] == key])
@@ -524,6 +530,13 @@ def extra_anchors(species, meshes, helpers):
         a['dhpc'] = sided(hv[hv[:, 2] <= np.percentile(hv[:, 2], 20)].mean(0))   # and the posterior (dorsal) one the back fifth
         mlo, mhi, mc = helpers['mm'][:3]
         a['tmn'] = sided([mhi[0] + 0.12, mc[1], mc[2]])                  # posterior hypothalamus, beside the mammillary bodies
+        thlo, thhi, _ = bbox(meshes, 'th')
+        thw = thhi[0] - thlo[0]
+        a['habenula'] = sided([0.1 * thw, thhi[1], thlo[2]])
+        a['mhb'] = sided([0.03 * thw, thhi[1], thlo[2]])                  # approximate midline marker at the dorsal-posterior thalamus
+        a['lhb'] = sided([0.17 * thw, thhi[1], thlo[2]])                  # approximate bilateral marker lateral to the MHb
+        vta_lo, vta_hi, _ = bbox(meshes, 'vta')
+        a['ipn'] = sided([0.02 * thw, vta_lo[1], vta_lo[2]])
         ov = np.vstack([m['_v'] for m in meshes if m['key'] == 'ofc'])    # NMT does not include the olfactory bulb: place it
         ov = ov[ov[:, 0] > 0]                                            # under the front of the orbital surface, near the midline
         front = ov[ov[:, 2] >= np.percentile(ov[:, 2], 70)]               # the front of the label also holds the frontal pole,
@@ -541,6 +554,8 @@ def extra_anchors(species, meshes, helpers):
     else:
         io_lo, io_hi, io_c = bbox(meshes, 'io')
         vlo, vhi, vc = bbox(meshes, 'vnc')
+        vta_lo, vta_hi, _ = bbox(meshes, 'vta')
+        a['ipn'] = sided([0.0, vta_lo[1] + 0.15 * (vta_hi[1] - vta_lo[1]), vta_lo[2] + 0.2 * (vta_hi[2] - vta_lo[2])])
         a['labyrinth'] = sided([0.45 * width, vc[1] - 0.15, vc[2]])
         a['eyes'] = sided([0.42 * width, blo[1] + 0.55 * (bhi[1] - blo[1]), bhi[2] - 0.3 * (bhi[2] - blo[2])])
         if 'grn' in helpers:  # serotonergic afferents arise mainly in the medullary reticular formation (rat)

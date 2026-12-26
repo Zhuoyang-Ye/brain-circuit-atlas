@@ -1023,6 +1023,22 @@
         "faces": 4000
       },
       {
+        "key": "lhb",
+        "src": 186,
+        "name": "Lateral habenula",
+        "entity": "lhb",
+        "group": "target",
+        "faces": 1000
+      },
+      {
+        "key": "mhb",
+        "src": 483,
+        "name": "Medial habenula",
+        "entity": "mhb",
+        "group": "target",
+        "faces": 1000
+      },
+      {
         "key": "vm",
         "src": 685,
         "name": "Ventromedial thalamus (VM)",

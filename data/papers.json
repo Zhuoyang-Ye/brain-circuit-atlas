@@ -24221,6 +24221,446 @@
     }
   },
   {
+    "key": "hu2020",
+    "pmid": "32269316",
+    "evidence": "synthesis",
+    "species": [
+      "multi"
+    ],
+    "methods": [
+      "review"
+    ],
+    "levels": [
+      "circuit",
+      "cognitive"
+    ],
+    "domains": [
+      "reward",
+      "emotion"
+    ],
+    "finding": "Review summarizes the LHb as receiving diverse limbic forebrain and basal-ganglia inputs and targeting noradrenergic, serotonergic and dopaminergic midbrain systems.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "zahm2017",
+    "pmid": "28647565",
+    "evidence": "synthesis",
+    "species": [
+      "multi"
+    ],
+    "methods": [
+      "review"
+    ],
+    "levels": [
+      "cellular",
+      "circuit"
+    ],
+    "domains": [
+      "architecture",
+      "reward",
+      "emotion"
+    ],
+    "finding": "Review covers LHb cytology, afferent and efferent connections, and the proposed limbic and pallidal subdivisions.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "antolinfontes2015",
+    "pmid": "25476971",
+    "evidence": "synthesis",
+    "species": [
+      "multi"
+    ],
+    "methods": [
+      "review"
+    ],
+    "levels": [
+      "molecular",
+      "cellular",
+      "circuit",
+      "cognitive"
+    ],
+    "domains": [
+      "reward",
+      "homeostasis"
+    ],
+    "finding": "Review describes MHb-IPN anatomy, neuronal populations and nicotinic-receptor mechanisms in nicotine aversion and withdrawal.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "groos2024",
+    "pmid": "38522071",
+    "evidence": "synthesis",
+    "species": [
+      "multi"
+    ],
+    "methods": [
+      "review"
+    ],
+    "levels": [
+      "cellular",
+      "circuit",
+      "cognitive"
+    ],
+    "domains": [
+      "reward",
+      "emotion",
+      "executive"
+    ],
+    "finding": "Review synthesizes LHb anatomy, cellular composition, value coding, connectivity and roles in value-guided behavior.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "matsumoto2007",
+    "pmid": "17522629",
+    "evidence": "observational",
+    "species": [
+      "macaque"
+    ],
+    "methods": [
+      "single-unit recording",
+      "electrical stimulation"
+    ],
+    "levels": [
+      "circuit",
+      "cognitive"
+    ],
+    "domains": [
+      "reward",
+      "executive"
+    ],
+    "finding": "In rhesus monkeys, lateral habenula neurons responded more to no-reward-predicting than reward-predicting targets; lateral habenula stimulation inhibited dopamine neurons.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "quina2015",
+    "pmid": "25099741",
+    "evidence": "anatomical",
+    "species": [
+      "mouse"
+    ],
+    "methods": [
+      "viral tract tracing",
+      "serial two-photon tomography"
+    ],
+    "levels": [
+      "circuit"
+    ],
+    "domains": [
+      "architecture",
+      "reward"
+    ],
+    "finding": "Anterograde and retrograde tracing mapped mouse LHb outputs, identifying the RMTg, median raphe, caudal dorsal raphe and pontine central gray as major targets.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "wallace2020",
+    "pmid": "32043968",
+    "evidence": "anatomical",
+    "species": [
+      "mouse"
+    ],
+    "methods": [
+      "single-cell transcriptional profiling",
+      "retrograde tracing",
+      "multiplexed FISH"
+    ],
+    "levels": [
+      "cellular",
+      "circuit"
+    ],
+    "domains": [
+      "architecture",
+      "reward"
+    ],
+    "finding": "Mouse LHb contains four neuronal subtypes that differentially target dopaminergic and GABAergic VTA cells; five MHb neuronal subtypes were also identified.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "hashikawa2020",
+    "pmid": "32272058",
+    "evidence": "anatomical",
+    "species": [
+      "mouse"
+    ],
+    "methods": [
+      "single-cell transcriptional profiling",
+      "multiplexed in situ hybridization"
+    ],
+    "levels": [
+      "cellular",
+      "circuit"
+    ],
+    "domains": [
+      "architecture",
+      "emotion"
+    ],
+    "finding": "Mouse single-cell profiling identified spatially distinct MHb and LHb neuronal types with different electrophysiological properties and responses to an aversive stimulus.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "qin2009",
+    "pmid": "19362132",
+    "evidence": "anatomical",
+    "species": [
+      "mouse"
+    ],
+    "methods": [
+      "retrograde and anterograde tract tracing",
+      "immunohistochemistry"
+    ],
+    "levels": [
+      "cellular",
+      "circuit"
+    ],
+    "domains": [
+      "architecture",
+      "homeostasis"
+    ],
+    "finding": "Mouse tracing found GABAergic medial-septum and diagonal-band input to MHb, glutamate-capable triangular-septum input, and MHb-IPN projection neurons capable of glutamate release.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "elayouby2021",
+    "pmid": "33380469",
+    "evidence": "intervention",
+    "species": [
+      "multi"
+    ],
+    "methods": [
+      "genetic manipulation",
+      "viral knockdown",
+      "electrophysiology"
+    ],
+    "levels": [
+      "molecular",
+      "circuit",
+      "cognitive"
+    ],
+    "domains": [
+      "reward",
+      "homeostasis"
+    ],
+    "finding": "Reducing α3-containing nicotinic receptors in the MHb-IPN circuit increased nicotine self-administration in mice and rats; α3β4* receptors mediated most nicotine-evoked currents in MHb neurons.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "souter2022",
+    "pmid": "34876472",
+    "evidence": "intervention",
+    "species": [
+      "mouse"
+    ],
+    "methods": [
+      "conditional knockout",
+      "optogenetics",
+      "electrophysiology"
+    ],
+    "levels": [
+      "cellular",
+      "circuit",
+      "cognitive"
+    ],
+    "domains": [
+      "reward",
+      "homeostasis"
+    ],
+    "finding": "Conditional VGLUT1 loss in mouse ventral MHb cholinergic neurons reduced glutamatergic currents at IPN synapses and increased nicotine self-administration.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "ely2019",
+    "pmid": "31252057",
+    "evidence": "observational",
+    "species": [
+      "human"
+    ],
+    "methods": [
+      "resting-state fMRI"
+    ],
+    "levels": [
+      "circuit",
+      "cognitive"
+    ],
+    "domains": [
+      "reward",
+      "emotion",
+      "executive"
+    ],
+    "finding": "Resting-state fMRI in 68 healthy adults found human habenula functional connectivity with VTA, raphe, periaqueductal gray, nucleus accumbens, striatum, pallidum, thalamus and cortical regions.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "torrisi2017",
+    "pmid": "27780778",
+    "evidence": "observational",
+    "species": [
+      "human"
+    ],
+    "methods": [
+      "7T resting-state fMRI"
+    ],
+    "levels": [
+      "circuit"
+    ],
+    "domains": [
+      "reward",
+      "emotion"
+    ],
+    "finding": "7T resting-state fMRI in healthy adults identified human habenula functional connectivity with septum, BNST, nucleus basalis, dorsal raphe, VTA, PAG, caudate, thalamus and cortical regions.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "shelton2012",
+    "pmid": "22323632",
+    "evidence": "observational",
+    "species": [
+      "human"
+    ],
+    "methods": [
+      "high-field fMRI",
+      "probabilistic tractography"
+    ],
+    "levels": [
+      "circuit",
+      "cognitive"
+    ],
+    "domains": [
+      "sensory",
+      "emotion"
+    ],
+    "finding": "In humans, noxious heat activated the habenula, and pain-related functional connectivity was reported with periaqueductal gray and putamen.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "manssuer2023",
+    "pmid": "36445730",
+    "evidence": "observational",
+    "species": [
+      "human"
+    ],
+    "methods": [
+      "intracranial local-field-potential recording",
+      "decision-making task"
+    ],
+    "levels": [
+      "cognitive",
+      "clinical"
+    ],
+    "domains": [
+      "reward",
+      "emotion",
+      "executive"
+    ],
+    "finding": "Intracranial recordings from 12 patients found human habenula high-gamma activity increased with monetary losses and high-risk choices and decreased with rewards.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "lazaridis2019",
+    "pmid": "30755721",
+    "evidence": "observational",
+    "species": [
+      "mouse"
+    ],
+    "methods": [
+      "monosynaptic rabies tracing",
+      "calcium imaging",
+      "behavioral conditioning"
+    ],
+    "levels": [
+      "cellular",
+      "circuit",
+      "cognitive"
+    ],
+    "domains": [
+      "reward",
+      "emotion"
+    ],
+    "finding": "Mouse LHb-projecting lateral hypothalamic Vglut2 neurons encoded negative valence and predicted aversive events; the study distinguished this pathway from the tested GPi input.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "huang2024",
+    "pmid": "38654275",
+    "evidence": "anatomical",
+    "species": [
+      "mouse"
+    ],
+    "methods": [
+      "viral tract tracing",
+      "whole-brain quantification"
+    ],
+    "levels": [
+      "cellular",
+      "circuit"
+    ],
+    "domains": [
+      "architecture",
+      "reward"
+    ],
+    "finding": "Whole-brain tracing found mouse LHb Vglut2-neuron inputs from more than 30 subregions and outputs concentrated in midbrain and pons, with broadly similar input-output patterns across sexes.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
+    "key": "yang2018",
+    "pmid": "29446381",
+    "evidence": "intervention",
+    "species": [
+      "multi"
+    ],
+    "methods": [
+      "photostimulation",
+      "local pharmacology",
+      "behavioral assays"
+    ],
+    "levels": [
+      "cellular",
+      "circuit",
+      "cognitive"
+    ],
+    "domains": [
+      "emotion",
+      "reward"
+    ],
+    "finding": "In rat and mouse depression models, ketamine reversed increased LHb bursting; optogenetically evoked LHb bursting drove behavioral despair and anhedonia.",
+    "regions": [
+      "habenula"
+    ]
+  },
+  {
     "key": "collins2026compensatory",
     "pmid": null,
     "regions": [

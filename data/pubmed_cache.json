@@ -20447,5 +20447,367 @@
     "pages": "27-38",
     "doi": "10.1016/j.biopsych.2018.05.015",
     "pmc": "PMC6169400"
+  },
+  "17522629": {
+    "authors": [
+      "Matsumoto M",
+      "Hikosaka O"
+    ],
+    "doi": "10.1038/nature05860",
+    "issue": "7148",
+    "journal": "Nature",
+    "journalFull": "Nature",
+    "pages": "1111-5",
+    "pmc": "",
+    "pmid": "17522629",
+    "title": "Lateral habenula as a source of negative reward signals in dopamine neurons",
+    "volume": "447",
+    "year": 2007
+  },
+  "19362132": {
+    "authors": [
+      "Qin C",
+      "Luo M"
+    ],
+    "doi": "10.1016/j.neuroscience.2009.03.085",
+    "issue": "3",
+    "journal": "Neuroscience",
+    "journalFull": "Neuroscience",
+    "pages": "827-37",
+    "pmc": "",
+    "pmid": "19362132",
+    "title": "Neurochemical phenotypes of the afferent and efferent projections of the mouse medial habenula",
+    "volume": "161",
+    "year": 2009
+  },
+  "22323632": {
+    "authors": [
+      "Shelton L",
+      "Pendse G",
+      "Maleki N",
+      "Moulton EA",
+      "Lebel A",
+      "Becerra L",
+      "Borsook D"
+    ],
+    "doi": "10.1152/jn.00012.2012",
+    "issue": "10",
+    "journal": "J Neurophysiol",
+    "journalFull": "Journal of neurophysiology",
+    "pages": "2633-48",
+    "pmc": "PMC3362277",
+    "pmid": "22323632",
+    "title": "Mapping pain activation and connectivity of the human habenula",
+    "volume": "107",
+    "year": 2012
+  },
+  "25099741": {
+    "authors": [
+      "Quina LA",
+      "Tempest L",
+      "Ng L",
+      "Harris JA",
+      "Ferguson S",
+      "Jhou TC",
+      "Turner EE"
+    ],
+    "doi": "10.1002/cne.23662",
+    "issue": "1",
+    "journal": "J Comp Neurol",
+    "journalFull": "The Journal of comparative neurology",
+    "pages": "32-60",
+    "pmc": "PMC4232452",
+    "pmid": "25099741",
+    "title": "Efferent pathways of the mouse lateral habenula",
+    "volume": "523",
+    "year": 2015
+  },
+  "25476971": {
+    "authors": [
+      "Antolin-Fontes B",
+      "Ables JL",
+      "Görlich A",
+      "Ibañez-Tallon I"
+    ],
+    "doi": "10.1016/j.neuropharm.2014.11.019",
+    "issue": "Pt B",
+    "journal": "Neuropharmacology",
+    "journalFull": "Neuropharmacology",
+    "pages": "213-22",
+    "pmc": "PMC4452453",
+    "pmid": "25476971",
+    "title": "The habenulo-interpeduncular pathway in nicotine aversion and withdrawal",
+    "volume": "96",
+    "year": 2015
+  },
+  "27780778": {
+    "authors": [
+      "Torrisi S",
+      "Nord CL",
+      "Balderston NL",
+      "Roiser JP",
+      "Grillon C",
+      "Ernst M"
+    ],
+    "doi": "10.1016/j.neuroimage.2016.10.034",
+    "issue": "",
+    "journal": "Neuroimage",
+    "journalFull": "NeuroImage",
+    "pages": "872-879",
+    "pmc": "PMC5303669",
+    "pmid": "27780778",
+    "title": "Resting state connectivity of the human habenula at ultra-high field",
+    "volume": "147",
+    "year": 2017
+  },
+  "28647565": {
+    "authors": [
+      "Zahm DS",
+      "Root DH"
+    ],
+    "doi": "10.1016/j.pbb.2017.06.004",
+    "issue": "",
+    "journal": "Pharmacol Biochem Behav",
+    "journalFull": "Pharmacology, biochemistry, and behavior",
+    "pages": "3-21",
+    "pmc": "PMC5659881",
+    "pmid": "28647565",
+    "title": "Review of the cytology and connections of the lateral habenula, an avatar of adaptive behaving",
+    "volume": "162",
+    "year": 2017
+  },
+  "29446381": {
+    "authors": [
+      "Yang Y",
+      "Cui Y",
+      "Sang K",
+      "Dong Y",
+      "Ni Z",
+      "Ma S",
+      "Hu H"
+    ],
+    "doi": "10.1038/nature25509",
+    "issue": "7692",
+    "journal": "Nature",
+    "journalFull": "Nature",
+    "pages": "317-322",
+    "pmc": "",
+    "pmid": "29446381",
+    "title": "Ketamine blocks bursting in the lateral habenula to rapidly relieve depression",
+    "volume": "554",
+    "year": 2018
+  },
+  "30755721": {
+    "authors": [
+      "Lazaridis I",
+      "Tzortzi O",
+      "Weglage M",
+      "Märtin A",
+      "Xuan Y",
+      "Parent M",
+      "Johansson Y",
+      "Fuzik J",
+      "Fürth D",
+      "Fenno LE",
+      "Ramakrishnan C",
+      "Silberberg G",
+      "Deisseroth K",
+      "Carlén M",
+      "Meletis K"
+    ],
+    "doi": "10.1038/s41380-019-0369-5",
+    "issue": "9",
+    "journal": "Mol Psychiatry",
+    "journalFull": "Molecular psychiatry",
+    "pages": "1351-1368",
+    "pmc": "PMC6756229",
+    "pmid": "30755721",
+    "title": "A hypothalamus-habenula circuit controls aversion",
+    "volume": "24",
+    "year": 2019
+  },
+  "31252057": {
+    "authors": [
+      "Ely BA",
+      "Stern ER",
+      "Kim JW",
+      "Gabbay V",
+      "Xu J"
+    ],
+    "doi": "10.1016/j.neuroimage.2019.06.015",
+    "issue": "",
+    "journal": "Neuroimage",
+    "journalFull": "NeuroImage",
+    "pages": "621-634",
+    "pmc": "PMC7089853",
+    "pmid": "31252057",
+    "title": "Detailed mapping of human habenula resting-state functional connectivity",
+    "volume": "200",
+    "year": 2019
+  },
+  "32043968": {
+    "authors": [
+      "Wallace ML",
+      "Huang KW",
+      "Hochbaum D",
+      "Hyun M",
+      "Radeljic G",
+      "Sabatini BL"
+    ],
+    "doi": "10.7554/eLife.51271",
+    "issue": "",
+    "journal": "Elife",
+    "journalFull": "eLife",
+    "pages": "",
+    "pmc": "PMC7012610",
+    "pmid": "32043968",
+    "title": "Anatomical and single-cell transcriptional profiling of the murine habenular complex",
+    "volume": "9",
+    "year": 2020
+  },
+  "32269316": {
+    "authors": [
+      "Hu H",
+      "Cui Y",
+      "Yang Y"
+    ],
+    "doi": "10.1038/s41583-020-0292-4",
+    "issue": "5",
+    "journal": "Nat Rev Neurosci",
+    "journalFull": "Nature reviews. Neuroscience",
+    "pages": "277-295",
+    "pmc": "",
+    "pmid": "32269316",
+    "title": "Circuits and functions of the lateral habenula in health and in disease",
+    "volume": "21",
+    "year": 2020
+  },
+  "32272058": {
+    "authors": [
+      "Hashikawa Y",
+      "Hashikawa K",
+      "Rossi MA",
+      "Basiri ML",
+      "Liu Y",
+      "Johnston NL",
+      "Ahmad OR",
+      "Stuber GD"
+    ],
+    "doi": "10.1016/j.neuron.2020.03.011",
+    "issue": "5",
+    "journal": "Neuron",
+    "journalFull": "Neuron",
+    "pages": "743-758.e5",
+    "pmc": "PMC7285796",
+    "pmid": "32272058",
+    "title": "Transcriptional and Spatial Resolution of Cell Types in the Mammalian Habenula",
+    "volume": "106",
+    "year": 2020
+  },
+  "33380469": {
+    "authors": [
+      "Elayouby KS",
+      "Ishikawa M",
+      "Dukes AJ",
+      "Smith ACW",
+      "Lu Q",
+      "Fowler CD",
+      "Kenny PJ"
+    ],
+    "doi": "10.1523/JNEUROSCI.0127-19.2020",
+    "issue": "8",
+    "journal": "J Neurosci",
+    "journalFull": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+    "pages": "1779-1787",
+    "pmc": "PMC8115890",
+    "pmid": "33380469",
+    "title": "α3* Nicotinic Acetylcholine Receptors in the Habenula-Interpeduncular Nucleus Circuit Regulate Nicotine Intake",
+    "volume": "41",
+    "year": 2021
+  },
+  "34876472": {
+    "authors": [
+      "Souter EA",
+      "Chen YC",
+      "Zell V",
+      "Lallai V",
+      "Steinkellner T",
+      "Conrad WS",
+      "Wisden W",
+      "Harris KD",
+      "Fowler CD",
+      "Hnasko TS"
+    ],
+    "doi": "10.1523/ENEURO.0481-21.2021",
+    "issue": "1",
+    "journal": "eNeuro",
+    "journalFull": "eNeuro",
+    "pages": "",
+    "pmc": "PMC8751853",
+    "pmid": "34876472",
+    "title": "Disruption of VGLUT1 in Cholinergic Medial Habenula Projections Increases Nicotine Self-Administration",
+    "volume": "9",
+    "year": 2022
+  },
+  "36445730": {
+    "authors": [
+      "Manssuer L",
+      "Ding Q",
+      "Zhang Y",
+      "Gong H",
+      "Liu W",
+      "Yang R",
+      "Zhang C",
+      "Zhao Y",
+      "Pan Y",
+      "Zhan S",
+      "Li D",
+      "Sun B",
+      "Voon V"
+    ],
+    "doi": "10.1093/brain/awac456",
+    "issue": "6",
+    "journal": "Brain",
+    "journalFull": "Brain : a journal of neurology",
+    "pages": "2642-2653",
+    "pmc": "PMC10232252",
+    "pmid": "36445730",
+    "title": "Risk and aversion coding in human habenula high gamma activity",
+    "volume": "146",
+    "year": 2023
+  },
+  "38522071": {
+    "authors": [
+      "Groos D",
+      "Helmchen F"
+    ],
+    "doi": "10.1016/j.celrep.2024.113968",
+    "issue": "4",
+    "journal": "Cell Rep",
+    "journalFull": "Cell reports",
+    "pages": "113968",
+    "pmc": "",
+    "pmid": "38522071",
+    "title": "The lateral habenula: A hub for value-guided behavior",
+    "volume": "43",
+    "year": 2024
+  },
+  "38654275": {
+    "authors": [
+      "Huang H",
+      "Liu X",
+      "Wang L",
+      "Wang F"
+    ],
+    "doi": "10.1186/s13293-024-00611-5",
+    "issue": "1",
+    "journal": "Biol Sex Differ",
+    "journalFull": "Biology of sex differences",
+    "pages": "37",
+    "pmc": "PMC11036720",
+    "pmid": "38654275",
+    "title": "Whole-brain connections of glutamatergic neurons in the mouse lateral habenula in both sexes",
+    "volume": "15",
+    "year": 2024
   }
 }
